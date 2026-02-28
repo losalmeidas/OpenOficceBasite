@@ -36,9 +36,13 @@ rpm-ostree install *.rpm
 Isso instalará todos os componentes principais do pacote no diretório /opt por padrão. 
 
 4. Integração com o Desktop
-Para que os ícones apareçam no menu do seu sistema, você deve instalar o pacote de integração: 
+Para que os ícones apareçam no menu do seu sistema, você deve instalar o pacote de integração:
+
 bash
 cd desktop-integration/
+
+
+https://share.google/aimode/oC4my6n3rYLfw9fbA
 rpm-ostree install  *.rpm
 systemclt reboot
 
