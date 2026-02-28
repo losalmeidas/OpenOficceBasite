@@ -42,8 +42,10 @@ bash
 cd desktop-integration/
 
 
-https://share.google/aimode/oC4my6n3rYLfw9fbA
+
 rpm-ostree install  *.rpm
 systemclt reboot
 
 (Nota: Escolha o arquivo que melhor se adapta à sua distro, como redhat-menus ou freedesktop-menus)
+
+https://share.google/aimode/oC4my6n3rYLfw9fbA
